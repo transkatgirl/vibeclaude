@@ -15,6 +15,6 @@
     "buttplug": "^5.0.2"
   },
   "devDependencies": {
-    "ws": "^8.18.0"
+    "ws": "^8.23.2"
   }
 }
